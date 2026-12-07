@@ -1,6 +1,6 @@
 # Data plan
 
-*2026-12-06. What the design needs, where it comes from and what is confirmed. Checked against the [Humanitarians AI dataset catalog](https://github.com/nikbearbrown/hai-research/tree/main/datasets) and its [WRDS guide](https://github.com/nikbearbrown/hai-research/blob/main/datasets/wrds-ai-exposure.md), metadata only. No file-level inventory has been run, and no data are in this repository.*
+*2026-12-06. What the design needs, where it comes from and what is confirmed. Checked against the [Humanitarians AI dataset catalog](https://github.com/nikbearbrown/hai-research/tree/main/datasets), which lists these sources in [its Creative Engineer section](https://github.com/nikbearbrown/hai-research/tree/main/datasets#the-creative-engineer), and its [WRDS guide](https://github.com/nikbearbrown/hai-research/blob/main/datasets/wrds-ai-exposure.md), metadata only. No file-level inventory has been run, and no data are in this repository.*
 
 ## What each part of the design needs
 
